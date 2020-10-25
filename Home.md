@@ -9,7 +9,7 @@ pkgin update
 pkgin install git nodejs py37-{Pillow,virtualenv,lxml,sqlite3} coreutils gmake automake ca-certificates
 
 # so i had to install npm by hand, heh
-tar -xJv -f pkgsrc.tar.xz -C /
+tar -xJv -f pkgsrc.tar.xz -C /usr
 cd /usr/pkgsrc/lang/npm
 make bin-install
 
